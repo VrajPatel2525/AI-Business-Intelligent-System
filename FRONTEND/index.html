@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Business Intelligence System</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'style.css') }}">
+</head>
+
+<body>
+
+
+    <!-- Side Bar  -->
+
+    <aside class="sidebar">
+        <h2 class="logo">AI BI SYSTEM</h2>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">Sales Analysis</a>
+            <a href="#">Customers</a>
+            <a href="#">Products</a>
+            <a href="#">AI Assistant</a>
+        </nav>
+
+    </aside>
+
+    <!-- Main Dashboard -->
+
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Business Analysis</h1>
+                <p>Welcome back.!! Here's Your Business Overview..!!</p>
+            </div>
+
+            <button class="profile-btn">Admin</button>
+
+        </header>
+
+        <h3>AI BUSINESS INTELLIGENCE & ANALYSIS SYSTEM</h3>
+        <p>Welcome to our Business Dashboard..!!</p>
+
+        <!-- KPI SECTION -->
+        <section class="kpi-container">
+
+            <div class="kpi-card">
+                <h4>Total Revenue</h4>
+                <p> ₹ 431502.0</p>
+            </div>
+
+            <div class="kpi-card">
+                <h4>Total Profit</h4>
+                <p>₹ 23955.0</p>
+            </div>
+
+            <div class="kpi-card">
+                <h4>Total Orders</h4>
+                <p>500</p>
+            </div>
+
+            <div class="kpi-card">
+                <h4>Total Quantity</h4>
+                <p>5615</p>
+            </div>
+
+        </section>
+
+
+        <section class="charts-container">
+
+            <div class="chart-card">
+                <h3>Top 5 Customers Revenue Share</h3>
+
+                <div class="chart-wrapper">
+                    <canvas id="customerRevenueChart"></canvas>
+                </div>
+                <!-- <p>Revenue Contribution by Customers</p> -->
+            </div>
+
+            <div class="chart-card">
+                <h3>Category wise Revenue</h3>
+                <!-- <p>Revenue Contribution by Category</p> -->
+                <canvas id="categoryRevenueChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Monthly Revenue Trend</h3>
+                <canvas id="monthRevenueChart"></canvas>
+                <!-- <p>Revenue Performance Over Time</p> -->
+            </div>
+
+            <div class="chart-card">
+                <h3>Category-wise Profit Analysis</h3>
+
+                <div class="chart-wrapper">
+                    <canvas id="profitChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
